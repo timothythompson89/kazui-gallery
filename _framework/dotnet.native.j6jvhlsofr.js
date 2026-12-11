@@ -5321,7 +5321,9 @@ var _mono_aot_Kazui_Host_Browser_get_method = Module['_mono_aot_Kazui_Host_Brows
 var _mono_aot_Kazui_Host_Browser_Interop_get_method = Module['_mono_aot_Kazui_Host_Browser_Interop_get_method'] = (a0) => (_mono_aot_Kazui_Host_Browser_Interop_get_method = Module['_mono_aot_Kazui_Host_Browser_Interop_get_method'] = wasmExports['mono_aot_Kazui_Host_Browser_Interop_get_method'])(a0);
 var _mono_aot_Kazui_Host_Shared_get_method = Module['_mono_aot_Kazui_Host_Shared_get_method'] = (a0) => (_mono_aot_Kazui_Host_Shared_get_method = Module['_mono_aot_Kazui_Host_Shared_get_method'] = wasmExports['mono_aot_Kazui_Host_Shared_get_method'])(a0);
 var _mono_aot_Kazui_Inspector_get_method = Module['_mono_aot_Kazui_Inspector_get_method'] = (a0) => (_mono_aot_Kazui_Inspector_get_method = Module['_mono_aot_Kazui_Inspector_get_method'] = wasmExports['mono_aot_Kazui_Inspector_get_method'])(a0);
+var _sin = Module['_sin'] = (a0) => (_sin = Module['_sin'] = wasmExports['sin'])(a0);
 var _cos = Module['_cos'] = (a0) => (_cos = Module['_cos'] = wasmExports['cos'])(a0);
+var _mono_aot_Kazui_Rain_get_method = Module['_mono_aot_Kazui_Rain_get_method'] = (a0) => (_mono_aot_Kazui_Rain_get_method = Module['_mono_aot_Kazui_Rain_get_method'] = wasmExports['mono_aot_Kazui_Rain_get_method'])(a0);
 var _mono_aot_Kazui_Underwater_get_method = Module['_mono_aot_Kazui_Underwater_get_method'] = (a0) => (_mono_aot_Kazui_Underwater_get_method = Module['_mono_aot_Kazui_Underwater_get_method'] = wasmExports['mono_aot_Kazui_Underwater_get_method'])(a0);
 var _mono_aot_Gallery_Browser_get_method = Module['_mono_aot_Gallery_Browser_get_method'] = (a0) => (_mono_aot_Gallery_Browser_get_method = Module['_mono_aot_Gallery_Browser_get_method'] = wasmExports['mono_aot_Gallery_Browser_get_method'])(a0);
 var _mono_aot_System_Collections_Concurrent_get_method = Module['_mono_aot_System_Collections_Concurrent_get_method'] = (a0) => (_mono_aot_System_Collections_Concurrent_get_method = Module['_mono_aot_System_Collections_Concurrent_get_method'] = wasmExports['mono_aot_System_Collections_Concurrent_get_method'])(a0);
@@ -5367,7 +5369,6 @@ var _exp = Module['_exp'] = (a0) => (_exp = Module['_exp'] = wasmExports['exp'])
 var _log = Module['_log'] = (a0) => (_log = Module['_log'] = wasmExports['log'])(a0);
 var _log2 = Module['_log2'] = (a0) => (_log2 = Module['_log2'] = wasmExports['log2'])(a0);
 var _log10 = Module['_log10'] = (a0) => (_log10 = Module['_log10'] = wasmExports['log10'])(a0);
-var _sin = Module['_sin'] = (a0) => (_sin = Module['_sin'] = wasmExports['sin'])(a0);
 var _sinh = Module['_sinh'] = (a0) => (_sinh = Module['_sinh'] = wasmExports['sinh'])(a0);
 var _tan = Module['_tan'] = (a0) => (_tan = Module['_tan'] = wasmExports['tan'])(a0);
 var _tanh = Module['_tanh'] = (a0) => (_tanh = Module['_tanh'] = wasmExports['tanh'])(a0);
